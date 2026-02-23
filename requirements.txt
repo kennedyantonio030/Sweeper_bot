@@ -1,0 +1,9 @@
+web3>=6.15.0
+eth-account>=0.11.0
+mnemonic>=0.21
+bip-utils>=2.9.0
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+colorama>=0.4.6
+solana>=0.34.0
+solders>=0.21.0
